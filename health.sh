@@ -1,6 +1,6 @@
 #! /bin/bash
 
-echo "System Health Report"
+echo "Application Health Report"
 echo "-------------------"
 echo "Uptime:"
 uptime
